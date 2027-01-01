@@ -6,7 +6,7 @@ using namespace geode::prelude;
 
 class $modify(EditorUI) {
 
-	CCArray* pasteObjects(gd::string p0, bool p1, bool p2) {
+	CCArray* pasteObjects(std::string p0, bool p1, bool p2) {
 		auto lel = GameManager::sharedState()->getEditorLayer();
 		auto skfMode = Mod::get()->getSettingValue<std::string>("skf-mode");
 
